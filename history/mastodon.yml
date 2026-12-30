@@ -1,7 +1,7 @@
 url: https://mstdn.uec.tokyo/about
-status: up
-code: 200
-responseTime: 664
-lastUpdated: 2026-12-30T03:09:13.580Z
+status: down
+code: 503
+responseTime: 672
+lastUpdated: 2026-12-30T21:15:28.188Z
 startTime: 2021-12-08T16:25:34.000Z
 generator: Upptime <https://github.com/upptime/upptime>
